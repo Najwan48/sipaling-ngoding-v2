@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warna yang disesuaikan agar sangat mirip dengan gambar referensi Behance */
+  --color-portfolio-green: #1b3322;   /* Hijau tua pekat khas background atas */
+  --color-portfolio-orange: #ffa800;  /* Oranye/Kuning emas terang untuk tombol & aksen */
+  --color-portfolio-cream: #f4ecd8;   /* Krem hangat untuk background utama di bawah */
+  --color-portfolio-dark: #111111;    /* Hitam lembut untuk teks agar tidak terlalu tajam */
+
+  /* Custom Font Families */
+  --font-sans: 'Syne', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+body {
+  background-color: var(--color-portfolio-cream);
+  color: var(--color-portfolio-dark);
+}
+
+/* Efek Text Outline untuk Teks Transparan */
+.text-stroke-cream {
+  -webkit-text-stroke: 2px #f4ecd8;
+}
+
+.text-stroke-dark {
+  -webkit-text-stroke: 2px #111111;
+}
+
+/* Animasi Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
