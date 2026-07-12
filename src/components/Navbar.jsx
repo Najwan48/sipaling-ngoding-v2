@@ -1,4 +1,5 @@
 import React from 'react';
+import { Magnetic } from "./AnimUtils";
 
 function Navbar() {
   return (
@@ -28,9 +29,16 @@ function Navbar() {
       </div>
 
       {/* Button CTA */}
-      <a href="mailto:najwan@example.com" className="bg-portfolio-orange text-portfolio-dark font-semibold px-5 py-2 rounded-full shadow-md hover:scale-105 transition-transform text-sm">
-        Get in touch!
-      </a>
+      <div className="hidden md:flex items-center">
+        <Magnetic>
+          <a
+            href="mailto:najwan@example.com"
+            className="bg-portfolio-orange text-portfolio-dark font-black px-5 py-2.5 rounded-xl border-2 border-portfolio-dark shadow-[4px_4px_0px_0px_rgba(17,17,17,1)] text-sm transition-all hover:bg-portfolio-cream"
+          >
+            Let's Talk!
+          </a>
+        </Magnetic>
+      </div>
     </nav>
   );
 }

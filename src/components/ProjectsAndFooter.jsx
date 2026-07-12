@@ -172,6 +172,15 @@ function ProjectsAndFooter() {
             <a href="#work" className="hover:text-portfolio-orange transition-colors">Work</a>
           </div>
 
+          {/* Social Links di Footer */}
+          <div className="flex space-x-4 text-xs font-mono">
+            <a href="https://github.com/Najwan48" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors">GitHub</a>
+            <span className="text-portfolio-cream/30">|</span>
+            <a href="https://www.instagram.com/_naajwan?igsh=MTM0bnl4ZWk0YXMydQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors">Instagram</a>
+            <span className="text-portfolio-cream/30">|</span>
+            <a href="https://www.tiktok.com/@forgetinwaves?_r=1&_t=ZS-97xqCQHR1bL" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors">TikTok</a>
+          </div>
+
           <p className="text-xs text-portfolio-cream/40">
             © 2026. Built from scratch with React & Tailwind v4.
           </p>

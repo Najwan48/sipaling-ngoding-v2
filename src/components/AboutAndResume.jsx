@@ -70,9 +70,20 @@ function AboutAndResume() {
           {/* Card Informasi Kontak (Gaya Neo-Brutalisme Kotak Hitam) */}
           <div className="bg-portfolio-dark text-portfolio-cream p-6 rounded-2xl space-y-4 border-2 border-portfolio-dark shadow-[8px_8px_0px_0px_rgba(252,163,17,1)]">
             <h3 className="text-2xl font-serif font-bold tracking-tight text-portfolio-orange">Contact Details</h3>
-            <div className="space-y-2 text-sm">
+            <div className="space-y-3 text-sm">
               <p>📍 <span className="text-neutral-400">Location:</span> Jakarta / Bogor, Indonesia</p>
-              <p>✉️ <span className="text-neutral-400">Email:</span> najwan@example.com</p>
+              <p>✉️ <span className="text-neutral-400">Email:</span> <a href="mailto:najwan@example.com" className="hover:text-portfolio-orange underline">najwan@example.com</a></p>
+              <div className="pt-2 border-t border-neutral-800 flex flex-col space-y-1.5 font-mono text-xs">
+                <a href="https://github.com/Najwan48" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors flex items-center space-x-1">
+                  <span>GitHub ➔</span>
+                </a>
+                <a href="https://www.instagram.com/_naajwan?igsh=MTM0bnl4ZWk0YXMydQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors flex items-center space-x-1">
+                  <span>Instagram ➔</span>
+                </a>
+                <a href="https://www.tiktok.com/@forgetinwaves?_r=1&_t=ZS-97xqCQHR1bL" target="_blank" rel="noreferrer" className="hover:text-portfolio-orange transition-colors flex items-center space-x-1">
+                  <span>TikTok ➔</span>
+                </a>
+              </div>
             </div>
           </div>
 
